@@ -495,9 +495,9 @@ PRODUCT_PACKAGES += \
     libSceneDetector_v1.camera.samsung \
     libSecC2ComponentStore \
     libSecureUILib \
-    libSemDataProps \
-    libSemTelephonyProps \
     libStDrvInt \
+    libVendorSemDataProps \
+    libVendorSemTelephonyProps \
     libadsp_default_listener \
     libarcsoft_multi_frame_video_hdr \
     libarcsoft_object_tracking \
@@ -585,7 +585,6 @@ PRODUCT_PACKAGES += \
     libqdma_file_agent \
     libqfp_sensortest \
     libqseed3 \
-    libril_sem \
     libsavscmn \
     libscenedetector.uniplugin@1.0 \
     libscveCommon \
@@ -674,11 +673,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.qspmhal@1.0-impl \
     vendor.samsung.hardware.nfc@2.0 \
     vendor.samsung.hardware.radio-V1-ndk \
-    vendor.samsung.hardware.radio.bridge-V1-ndk \
     vendor.samsung.hardware.radio.channel-V1-ndk \
-    vendor.samsung.hardware.radio.data-V1-ndk \
-    vendor.samsung.hardware.radio.messaging-V1-ndk \
-    vendor.samsung.hardware.radio.sim-V1-ndk \
     vendor_lib_rfsa_adsp_capi_v2_aptX_CLHDAD_Encoder_so \
     vendor_lib_rfsa_adsp_libapps_mem_heap_so \
     vendor_lib_rfsa_adsp_libcamera_nn_skel_so \
@@ -707,7 +702,6 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.thermal@1.0-manifest.xml \
     adpl \
     adsprpcd \
-    argosd \
     cdsprpcd \
     cnss-daemon \
     dspservice \
@@ -719,7 +713,6 @@ PRODUCT_PACKAGES += \
     android.hardware.neuralnetworks@1.3-service-qti \
     macloader \
     nxp.android.hardware.nfc@1.2-service \
-    rild \
     vendor.display.color@1.0-service \
     vendor.qti.hardware.capabilityconfigstore@1.0-service \
     vendor.qti.hardware.qseecom@1.0-service \
